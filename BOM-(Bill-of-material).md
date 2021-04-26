@@ -28,7 +28,7 @@
 | 1 | 17P header socket | | 17x2.54mm |
 | 1 | DIN plastic case | ZD1006J ABS V0 | |
 | 1 | Top lid for DIN case | ZDFJ1006 ABS V0 | |
-| 4 | Screw lid for DIN case | ZD3TCS ABS V0 | |
+| 4 | Screw lid for DIN case | ZD3TC ABS V0 | |
 
 ## Optional status LED
 | Component | Value | Package |
@@ -58,4 +58,4 @@ In case you run out of I/O you can use the same PCB and extend the main via buff
 | 1 | 3.3V LDO | AMS1117 _or_ LM1117-3.3 | SOT-223 |
 | 1 | DIN plastic case | ZD1006J ABS V0 | |
 | 1 | Top lid for DIN case | ZDFJ1006 ABS V0 | |
-| 4 | Screw lid for DIN case | ZD3TCS ABS V0 | |
+| 4 | Screw lid for DIN case | ZD3TC ABS V0 | |
