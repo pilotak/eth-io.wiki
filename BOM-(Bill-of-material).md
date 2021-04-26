@@ -44,7 +44,7 @@
 In case you run out of I/O you can use the same PCB and extend the main via buffered I2C
 | Qty | Component | Value | Package |
 |:---:| --------- | ----- | ------- |
-| 1 | Capacitor | 100uF/6.3V | PANASONIC_C (5x5.8mm) |
+| 1 | Capacitor | 22uF/6.3V (50V) | PANASONIC_C (5x5.8mm) |
 | 2 | Capacitor | 100n | 0805 |
 | 4 | 12P PCB plug-in terminal | MC1,5-12-G-3,81 _or_ KF2EDG 12P 3.81 pitch | |
 | 1 | Dual shottky diode | BAT54A | SOT23 | 
