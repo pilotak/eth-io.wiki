@@ -23,15 +23,15 @@ Everything **except terminals!**, [component layout](https://raw.githubuserconte
 # Make a hole for RJ45
 Outline the ethernet socket and drill/file the hole
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/4.jpg" alt="RJ45 hole 1" height="350">
-  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/5.jpg" alt="RJ45 hole 2" height="350">
+  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/4.jpg" alt="RJ45 hole 1" height="300">
+  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/5.jpg" alt="RJ45 hole 2" height="300">
 </p>
 
 # Short the screw lid
 Substract the height of the terminal by ~8mm. You can also buy version without sides (ZD3TCS ABS V0) bu you will ended up with the space above terminals
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/6.jpg" alt="Screw lid 1" height="350">
-  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/7.jpg" alt="Screw lid 2" height="350">
+  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/6.jpg" alt="Screw lid 1" height="300">
+  <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/7.jpg" alt="Screw lid 2" height="300">
 </p>
 
 # File/Cut the terminals place in plastic case
