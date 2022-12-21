@@ -3,6 +3,11 @@ In order to properly boot the ESP32 you need to "fix" the breakout board - add a
 <p align="center">
   <img src="https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/1.jpg" alt="OSC fix" height="300">
 </p>
+There are also versions of the Ethernet breakout board with the oscillator on the top. Following image shows where the jumper wire should be added in this case.
+<p><strong>Warning: There is a version of the breakout board with the top-side oscillator that does not fit into the intended footprint. Make sure the version you are buying has the "LAN8720 Eth Board" marking above the RJ45 socket. The compatible version dimensions are 27x56(mm)<strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pilotak/eth-io/development/images/assembly/1a.jpg" alt="OSC fix" height="300">
+</p>
 
 # Solder components
 Everything **except terminals!**, [component layout](https://raw.githubusercontent.com/pilotak/eth-io/master/images/assembly/ESP32-ETH-IO_v2.1_components.pdf) will help you out
